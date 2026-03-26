@@ -1,0 +1,163 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+/* Основний контейнер */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    background: #f5f6fa;
+    /* always show vertical scrollbar to avoid horizontal shift */
+    overflow-y: scroll;
+}
+
+h1 {
+    color: #333;
+}
+
+/* Drag & Drop зона */
+#dropArea {
+    width: 350px;
+    height: 220px;
+    border: 2px dashed #6c63ff;
+    border-radius: 16px;
+    background: #fff;
+    color: #555;
+    cursor: pointer;
+    text-align: center;
+    padding: 20px;
+    transition: 0.25s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#dropArea:hover {
+    border-color: #4d45ff;
+    background: #f0f0ff;
+}
+
+/* Підсвітка при перетягуванні */
+#dropArea.dragover {
+    border-color: #3c2eff;
+    background: #e8e6ff;
+}
+
+/* Прев’ю фото */
+#preview {
+    max-width: 90%;
+    max-height: 160px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.model-selector {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.label-text {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #444;
+}
+
+.toggle-container {
+    display: inline-flex;
+    background: #e0e0e0;
+    padding: 4px;
+    border-radius: 12px;
+}
+
+.toggle-container input[type="radio"] {
+    display: none;
+}
+
+.toggle-container label {
+    padding: 8px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+.toggle-container input[type="radio"]:checked + label {
+    background: #6c63ff;
+    color: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Кнопка */
+button {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: #6c63ff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4d45ff;
+}
+
+/* result paragraph narrow and wrap long text */
+#result {
+    max-width: 350px;
+    word-wrap: break-word;
+    text-align: center;
+}
+
+.result-container {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#result {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    resize: vertical; /* Дозволяє користувачу змінювати висоту */
+    background: #fff;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+}
+
+#copyBtn {
+    margin-top: 0; /* Прибираємо зайвий відступ */
+    background: #28a745; /* Зелений колір для кнопки копіювання */
+}
+
+#copyBtn:hover {
+    background: #218838;
+}
